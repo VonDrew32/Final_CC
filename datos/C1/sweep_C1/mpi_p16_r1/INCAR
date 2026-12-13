@@ -1,0 +1,17 @@
+SYSTEM  = bcc Fe 4 atomos calibracion
+ENCUT   = 400
+PREC    = Accurate
+ISPIN   = 2
+MAGMOM  = 4*2.5
+ISMEAR  = 1
+SIGMA   = 0.2
+LWAVE   = .FALSE.
+LCHARG  = .FALSE.
+RANDOM_SEED = 12345 0 0
+NBANDS  = 48
+KPAR    = 1
+NCORE   = 1
+INIWAV = 0
+EDIFF = 1E-10
+NELMIN = 20
+NELM = 20

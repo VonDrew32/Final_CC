@@ -1,0 +1,2 @@
+mode,val,n,job,node,t_loop,t_cpu,t_elapsed,t_wall,nloop,nkpts,nbands,mag,etot,rc,encut,npw,module
+enc,800,8,531244,granado-compute-14,179.6106,179.0241,181.716,182.813,13,45,48,8.7561,-32.94586967,0,800,2361,vasp/6.3.0-gnu9-openmpV2

@@ -1,0 +1,3 @@
+--- metricas ---
+mode,val,n,job,node,t_loop,t_cpu,t_elapsed,t_wall,nloop,nkpts,nbands,mag,etot,rc,encut,npw,module
+kpt,2x4x4,8,531226,granado-compute-14,22.2323,22.1386,23.616,24.655,15,12,48,7.9454,-32.79471399,0,400,855,vasp/6.3.0-gnu9-openmpV2
