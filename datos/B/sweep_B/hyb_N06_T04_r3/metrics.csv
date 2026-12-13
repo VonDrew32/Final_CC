@@ -1,0 +1,2 @@
+mode,n,t,rep,job,node,t_loop,t_cpu,t_elapsed,t_wall,nloop,nkpts,nbands,mag,etot,rc,kpar,ncore,maxrss_kb,module
+hyb,6,4,3,531100,granado-compute-17,128.8688,511.2345,131.420,132.481,15,45,48,8.7569,-32.94751140,0,1,1,,vasp/6.3.0-gnu9-openmpV2
