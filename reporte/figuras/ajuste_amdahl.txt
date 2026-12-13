@@ -1,0 +1,13 @@
+Amdahl, todos los p: f = 0.0948  (S_inf = 10.5); error relativo maximo en t = 17.4 %
+Amdahl, p <= 16: f = 0.0771  (S_inf = 13.0); error relativo maximo en t = 7.5 %
+Amdahl + sobrecosto lineal c(p-1), todos los p: f = 0.0270  (S_inf = 37.1); c = 0.1066 s por rango y por iteracion; error relativo maximo en t = 2.4 %
+
+Karp-Flatt e(p) = (1/S - 1/p) / (1 - 1/p), MPI:
+  p =  2: S = 1.91, E = 0.96, e = 0.046
+  p =  4: S = 3.44, E = 0.86, e = 0.055
+  p =  8: S = 5.72, E = 0.71, e = 0.057
+  p = 12: S = 6.89, E = 0.57, e = 0.067
+  p = 16: S = 7.11, E = 0.44, e = 0.083
+  p = 24: S = 6.71, E = 0.28, e = 0.112
+
+OpenMP: S maximo = 1.17; f -> 1, el ajuste de Amdahl no tiene sentido (dominan la sincronizacion de hilos y la FFT pequena, no la fraccion serie).
